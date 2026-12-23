@@ -1,0 +1,28 @@
+# This repo is PUBLIC. Only what's needed to build the app goes to GitHub.
+# Everything is private by default: a new file or folder stays on this Mac
+# unless it is on the list below. To share something new, add it here on purpose.
+
+/*
+!/.gitignore
+!/.githooks/
+!/README.md
+!/App/
+
+# Inside App: never build output
+.build/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+*.app
+
+# Never, anywhere
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.private
