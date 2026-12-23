@@ -10,8 +10,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-VERSION="${1:?Usage: scripts/release.sh VERSION \"one line about what's new\"}"
-NOTES="${2:?Add one line about what's new, in quotes}"
+VERSION="${1:?Usage: scripts/release.sh VERSION \"one line about what is new\"}"
+NOTES="${2:?Add one line about what is new, in quotes}"
 REPO="connectwithlekha-collab/Natya"
 TOOLS=".build/artifacts/sparkle/Sparkle/bin"
 
