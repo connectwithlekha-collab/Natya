@@ -2,22 +2,39 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>CFBundleName</key><string>Natya</string>
-	<key>CFBundleDisplayName</key><string>Natya</string>
-	<key>CFBundleIdentifier</key><string>app.natya.mac</string>
-	<key>CFBundleExecutable</key><string>Natya</string>
-	<key>CFBundleIconFile</key><string>AppIcon</string>
-	<key>CFBundlePackageType</key><string>APPL</string>
-	<key>CFBundleShortVersionString</key><string>0.1</string>
-	<key>CFBundleVersion</key><string>1</string>
-	<key>LSMinimumSystemVersion</key><string>14.0</string>
-	<key>LSApplicationCategoryType</key><string>public.app-category.education</string>
-	<key>NSHighResolutionCapable</key><true/>
-	<key>NSPrincipalClass</key><string>NSApplication</string>
-	<key>NSCameraUsageDescription</key><string>Natya uses your camera to see your hands and posture and give you feedback. Video stays on this Mac and is never recorded.</string>
-	<key>SUFeedURL</key><string>https://github.com/connectwithlekha-collab/Natya/releases/latest/download/appcast.xml</string>
-	<key>SUPublicEDKey</key><string>c6bB6LnLxWHlEUHr2WiHsM/2xTCluX3kKnPM4uyPMPc=</string>
-	<key>SUEnableAutomaticChecks</key><true/>
-	<key>SUScheduledCheckInterval</key><integer>21600</integer>
+	<key>CFBundleDisplayName</key>
+	<string>Natya</string>
+	<key>CFBundleExecutable</key>
+	<string>Natya</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.natya.mac</string>
+	<key>CFBundleName</key>
+	<string>Natya</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.education</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Natya uses your camera to see your hands and posture and give you feedback. Video stays on this Mac and is never recorded.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://github.com/connectwithlekha-collab/Natya/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>c6bB6LnLxWHlEUHr2WiHsM/2xTCluX3kKnPM4uyPMPc=</string>
+	<key>SUScheduledCheckInterval</key>
+	<integer>21600</integer>
 </dict>
 </plist>
